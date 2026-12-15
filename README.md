@@ -6,6 +6,8 @@ It does only what the bridge screen of the city app «Цифрове Запор�
 
 Free, ad-free and open source. No account, no analytics.
 
+> **Status:** early release (0.1.x). Install the signed `bridges-zp.apk` from the [latest release](https://github.com/kolod/bridges-zp/releases/latest), or build from source (see **Build**).
+
 ## What it does
 
 - **Status now.** The main screen lists every crossing with its status (closed, restricted or open), when the status was set, and any direction, detour or comment the city publishes.
