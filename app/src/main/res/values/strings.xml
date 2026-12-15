@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZP Bridges</string>
+    <string name="title_bridges">Bridges of Zaporizhzhia</string>
+    <string name="title_history">Change history</string>
+
+    <string name="action_history">History</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_back">Back</string>
+
+    <string name="status_closed">Closed</string>
+    <string name="status_restricted">Restricted</string>
+    <string name="status_open">Open</string>
+    <string name="status_unknown">Unknown</string>
+
+    <string name="summary_all_open">All crossings are open</string>
+    <plurals name="summary_closed">
+        <item quantity="one">%d crossing is closed</item>
+        <item quantity="other">%d crossings are closed</item>
+    </plurals>
+
+    <string name="status_since">Since %1$s</string>
+    <string name="direction">Direction: %1$s</string>
+    <string name="detour">Detour: %1$s</string>
+    <string name="checked_at">Checked at %1$s</string>
+    <string name="offline_with_data">No connection to the server. Showing data checked at %1$s.</string>
+    <string name="offline_no_data">No connection to the server. Pull down to try again.</string>
+    <string name="loading">Loading…</string>
+    <string name="source">Source: digital.zp.gov.ua</string>
+
+    <string name="history_empty">No changes yet. They appear here when the app notices a bridge closing or opening.</string>
+    <string name="history_first_seen">First record</string>
+    <string name="history_noticed_at">Noticed at %1$s</string>
+
+    <string name="notification_channel">Bridge status changes</string>
+    <string name="notification_channel_description">A bridge or the DniproHES dam closed or opened</string>
+</resources>

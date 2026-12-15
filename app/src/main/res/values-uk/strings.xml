@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Мости ЗП</string>
+    <string name="title_bridges">Мости Запоріжжя</string>
+    <string name="title_history">Історія змін</string>
+
+    <string name="action_history">Історія</string>
+    <string name="action_refresh">Оновити</string>
+    <string name="action_back">Назад</string>
+
+    <string name="status_closed">Рух перекрито</string>
+    <string name="status_restricted">Ускладнення руху</string>
+    <string name="status_open">Рух відкрито</string>
+    <string name="status_unknown">Невідомо</string>
+
+    <string name="summary_all_open">Усі переправи відкриті</string>
+    <plurals name="summary_closed">
+        <item quantity="one">Перекрито %d переправу</item>
+        <item quantity="few">Перекрито %d переправи</item>
+        <item quantity="many">Перекрито %d переправ</item>
+        <item quantity="other">Перекрито %d переправи</item>
+    </plurals>
+
+    <string name="status_since">З %1$s</string>
+    <string name="direction">Напрямок: %1$s</string>
+    <string name="detour">Об’їзд: %1$s</string>
+    <string name="checked_at">Перевірено о %1$s</string>
+    <string name="offline_with_data">Немає зв’язку з сервером. Показано дані, перевірені о %1$s.</string>
+    <string name="offline_no_data">Немає зв’язку з сервером. Потягніть униз, щоб спробувати ще раз.</string>
+    <string name="loading">Завантаження…</string>
+    <string name="source">Джерело: digital.zp.gov.ua</string>
+
+    <string name="history_empty">Змін ще немає. Вони з’являться тут, коли застосунок помітить перекриття або відкриття мосту.</string>
+    <string name="history_first_seen">Перший запис</string>
+    <string name="history_noticed_at">Помічено о %1$s</string>
+
+    <string name="notification_channel">Зміни стану мостів</string>
+    <string name="notification_channel_description">Міст або гребля ДніпроГЕС перекриті чи відкриті</string>
+</resources>
